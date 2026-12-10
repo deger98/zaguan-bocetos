@@ -264,10 +264,10 @@ footer .redes a{color:var(--naranja);padding:10px 0}
 <div class="barra" hidden><div><span aria-live="polite" id="cuenta">Tu lista está vacía</span><a class="btn btn-n" id="enviar" href="#zg-wa" data-wa="">Enviar por WhatsApp</a></div></div>
 
 <div id="zg-wa" role="dialog" aria-modal="true" aria-labelledby="zg-wa-t"><div class="caja">
-<h2 class="cond" id="zg-wa-t">Así le llega tu consulta al negocio</h2>
-<p>En el sitio real, el botón abre el WhatsApp de Tandiet con este mensaje armado. Esto es un boceto: no se envía nada.</p>
+<h2 class="cond" id="zg-wa-t">Tu consulta</h2>
+<p>Revisá el mensaje. Al tocar «Enviar por WhatsApp» se abre WhatsApp con el texto listo para mandar a Tandiet (2494 516507).</p>
 <pre id="zg-msg">Hola Tandiet, quería hacer una consulta.</pre>
-<a class="btn btn-c" href="#catalogo" id="zg-volver">Volver al boceto</a>
+<div class="acciones"><a class="btn btn-n" id="zg-enviar" href="https://wa.me/5492494516507" target="_blank" rel="noopener">Enviar por WhatsApp</a><a class="btn btn-c" href="#catalogo" id="zg-volver">Volver</a></div>
 </div></div>
 
 <script>
@@ -303,7 +303,8 @@ footer .redes a{color:var(--naranja);padding:10px 0}
     e.preventDefault(); volverA=a;
     var q=a.dataset.wa||''; var m=q.indexOf('?text=')===0?decodeURIComponent(q.slice(6)):'Hola Tandiet, quería hacer una consulta.';
     document.getElementById('zg-msg').textContent=m;
-    dlg.classList.add('abierto'); document.getElementById('zg-volver').focus();
+    document.getElementById('zg-enviar').href='https://wa.me/5492494516507?text='+encodeURIComponent(m);
+    dlg.classList.add('abierto'); document.getElementById('zg-enviar').focus();
   });
   function cerrar(){dlg.classList.remove('abierto'); if(location.hash==='#zg-wa') history.replaceState(null,'',location.pathname); if(volverA) volverA.focus();}
   document.getElementById('zg-volver').addEventListener('click',function(e){e.preventDefault();cerrar();});
