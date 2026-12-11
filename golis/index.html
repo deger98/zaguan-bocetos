@@ -702,12 +702,39 @@ body.style-pizarra .menu-board-hero .board-meta dt{text-decoration-color:var(--z
 body.style-pizarra .site-header .brand img{mix-blend-mode:normal;filter:none;border-radius:50%;height:42px;width:42px;object-fit:cover}
 .price-current{font-variant-numeric:tabular-nums;white-space:nowrap}
 .zg-hero-fotos{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4vw,14px)}
-.zg-hero-fotos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block;border:2px solid color-mix(in srgb,var(--zi-tiza) 45%,transparent)}
+.zg-hero-fotos img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;display:block;border:2px solid color-mix(in srgb,var(--zi-tiza) 45%,transparent)}
 .zg-fotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin-top:14px}
 .zg-fotos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
 .zg-fuente{font-size:.95rem;margin-top:12px}
 #catalogo>.zg-nota-precios{width:min(1080px,calc(100% - 32px));max-width:none;margin:16px auto 0;box-sizing:border-box}
-@media (max-width:600px){.zg-hero-fotos img{aspect-ratio:3/4;border-radius:10px}}
+/* Mobile first: la base es el celular; desde 600px se recupera el aire de escritorio */
+body.style-pizarra .menu-board-hero{padding-top:18px;padding-bottom:16px}
+body.style-pizarra .menu-board-title h1{margin-bottom:6px}
+body.style-pizarra .menu-board-title .chalk-underline{margin-bottom:8px}
+body.style-pizarra .board-meta{padding-top:6px;padding-bottom:6px}
+body.style-pizarra .board-meta-row{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px}
+body.style-pizarra .zg-hero-fotos{margin-top:4px}
+#catalogo>.zg-nota-precios{margin-top:12px;width:auto;margin-left:0;margin-right:0}
+body.style-pizarra .menu-row-line .leader-dots{display:none}
+.menu-search>label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+body.style-pizarra .menu-section{padding-top:24px}
+body.style-pizarra .menu-list .product-card{padding-top:10px;padding-bottom:10px}
+body.style-pizarra .menu-row-line{align-items:center}
+body.style-pizarra .menu-row-line .price-action{align-self:center;align-items:center}
+@media (min-width:600px){
+ .zg-hero-fotos img{aspect-ratio:4/3;border-radius:14px}
+ body.style-pizarra .menu-board-hero{padding-top:28px;padding-bottom:24px}
+ body.style-pizarra .board-meta-row{display:block}
+ body.style-pizarra .menu-board-title h1{margin-bottom:12px}
+ body.style-pizarra .menu-board-title .chalk-underline{margin-bottom:14px}
+ body.style-pizarra .board-meta{padding-top:12px;padding-bottom:12px}
+ body.style-pizarra .zg-hero-fotos{margin-top:0}
+ #catalogo>.zg-nota-precios{margin-top:16px;width:min(1080px,calc(100% - 32px));margin-left:auto;margin-right:auto}
+ body.style-pizarra .menu-row-line .leader-dots{display:block}
+ .menu-search>label{position:static;width:auto;height:auto;overflow:visible;clip:auto}
+ body.style-pizarra .menu-section{padding-top:40px}
+ body.style-pizarra .menu-list .product-card{padding-top:14px;padding-bottom:14px}
+}
 /*# sourceURL=bc-child-inline-css */
 </style>
 <style>.bc-option-sheet{position:fixed;inset:0;margin:auto;width:min(520px,calc(100% - 32px));max-height:min(820px,calc(100dvh - 32px));padding:0;border:2px solid var(--text);border-radius:20px;background:var(--background);color:var(--text);box-shadow:4px 4px 0 var(--text);overflow:hidden}
