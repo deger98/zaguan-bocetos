@@ -4,3 +4,4 @@ Páginas de muestra para comercios de Tandil. No son sus sitios oficiales: el bo
 
 - `golis/`: Goli’s Sandwichería (carta de diciembre de 2026).
 - `tandiet/`: Dietéticas Tandiet (catálogo de WhatsApp, diciembre de 2026).
+- `baro/`: Rotisería Baro (carta armada con su Instagram, diciembre de 2026).
