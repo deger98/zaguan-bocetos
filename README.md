@@ -7,3 +7,4 @@ Páginas de muestra para comercios de Tandil. No son sus sitios oficiales: el bo
 - `baro/`: Rotisería Baro (carta armada con su Instagram, diciembre de 2026).
 - `vuelta-y-vuelta/`: Vuelta y Vuelta (carta y precios de su catálogo de WhatsApp, diciembre de 2026).
 - `pizzceli/`: Pizzceli (carta y precios de su historia destacada «Carta» de Instagram, diciembre de 2026).
+- `krk/`: KRK Pizza & Beer (carta y precios de su historia destacada «Menú» de Instagram, diciembre de 2026; dos sucursales).
